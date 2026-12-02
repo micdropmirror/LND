@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Página multimedia del departamento</title>
+  </head>
+  <body>
+   
+    <header>
+      <h1>Contenído multimedia del departamento de informática</h1>
+    </header>
+
+
+    <nav aria-label="Menú">
+      <ul>
+        <li><a href="#imagenes">Imagenes</a></li>
+        <li><a href="#audiosdeinteres">Audios de interes</a></li>
+        <li><a href="#videosinformativos">Videos divulgativos relacionados a informática</a></li>
+        <li><a href="#cursosyoutube">Cursos de gratuitos que te ayudarán</a></li>
+      </ul>
+    </nav>
+
+
+    <section id="imagenes">
+      <h2>Imagenes</h2>
+
+
+        <h3>No olvides dar mantenimiento a tus equipos</h3>
+        <p>Realizar una limpieza periódica del polvo en los componentes internos, como discos duros, ventiladores y placas, evita el sobrecalentamiento y alarga la vida útil de tu ordenador.</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOD6aIfT3D2WyX9Wx3z3si5J-3FRbQmrIoZciLWKS7-w&s=10" alt="mantenimiento de un equipo informático"  width="300">
+
+
+
+
+        <h3>La ergonomía es fundamentál, no lo olvides</h3>
+        <p>Organizar tu puesto de trabajo ajustando la altura del monitor, la silla y los periféricos —tanto sentado como de pie— previene lesiones y mejora tu bienestar frente al ordenador.<</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReZq2TKc3YWyZ5GUxbVZSmeZL_gRWXoqvO18i9bwOuzA&s=10" alt="la ergonoía en el entorno informático" width="300">
+    </section>
+
+
+    <section id="audiosdeinteres">
+      <h2>Audios de interes</h2>
+
+
+        <h3>¿Por qué los auriculares Bluetooth siguen sonando como una radio AM?</h3>
+        <p>Información: Episodio del pódcast My Weird Prompts (#6419, noviembre de 2026) que explora las limitaciones técnicas de los micrófonos y códecs inalámbricos actuales, conectando el diseño de hardware de audio con los avances en inteligencia artificial.
+        </p>    
+         <audio
+        controls
+        src="https://archive.org/details/mwp-ep6419-bluetooth-headset-mic-quality-62141?start=4"
+        ></audio>
+       
+        <h3>1. El mundo real de la tecnología: ciencia, sociedad y democracia</h3>
+        <p>Información: Ciclo de cinco conferencias en formato MP3 impartidas por la física y pensadora Ursula Franklin para la cadena CBC. En ellas reflexiona de manera crítica sobre el impacto de la tecnología moderna en la vida cotidiana, la justicia social y los sistemas democráticos.</p>
+        <audio
+        controls
+        src="https://archive.org/details/the-real-world-of-technology"
+        ></audio>
+       
+    </section>
+
+
+       
+    <section id="videosinformativos">
+      <h2>Videos divulgativos relacionados a informática</h2>
+
+
+        <h3>¿Estábamos listos para vivir en la red? La ciberseguridad en el umbral del siglo XXI</h3>
+        <p>A las puertas del año 2000, internet empezaba a entrar en los hogares junto a sus primeros riesgos: virus por correo, robo de contraseñas y estafas en línea. Este episodio muestra cómo se combatían aquellas amenazas iniciales y nos invita a pensar cuánto ha cambiado el mundo: de proteger un ordenador aislado con un antivirus básico, a defender nuestra identidad y privacidad en una vida completamente conectada.
+</p>
+        <video
+        controls
+        width="300"
+        src="https://archive.org/details/Computer1999"
+        ></video>
+
+
+        <h3> Cuando editar un vídeo requería una fortuna: El sueño del estudio en casa de 1998</h3>
+        <p> En 1998, editar vídeo digital desde casa exigía ordenadores potentes, tarjetas especiales y programas costosos al alcance de muy pocos. Ver estas primeras demostraciones permite apreciar la velocidad de la evolución tecnológica: lo que entonces requería equipos pesados y horas de espera, hoy lo llevamos en el bolsillo dentro de cualquier teléfono móvil para crear y compartir al instante.</p>
+        <video
+        controls
+        width="300"
+        src="https://archive.org/details/Desktopv98"
+        ></video>
+       
+    </section>
+
+
+    <section id="cursosyoutube">
+      <h2>Cursos de gratuitos que te ayudarán</h2>
+       
+        <h3>Introducción a los sistemas operativos</h3>
+        <p>Este video es una clase introductoria sobre los sistemas operativos, explicando que son programas encargados de gestionar el hardware, servir de base para las aplicaciones y actuar como intermediarios entre el usuario y la computadora (0:51). Además, menciona ejemplos populares como Windows, Linux, macOS y Android (1:16), y enumera sus principales tipos (como por lotes, tiempo compartido y tiempo real) (11:26). Finalmente, resume sus funciones esenciales —como la asignación de recursos y gestión de memoria— y sus dos objetivos fundamentales: ofrecer comodidad y eficiencia al usuario (12:33).</p>
+        <iframe
+        src="https://youtu.be/vBURTt97EkA?si=gIpcZpxq_f3BE55V"
+        title="Introducción a los sistemas operativos"
+        width="400"
+        height="180"
+        loading="lazy"
+        allowfullscreen>
+        </iframe>
+
+
+    </section>
+
+
+  </body>
+</html>

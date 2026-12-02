@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Formulario de soporte técnico</title>
+  </head>
+    <body>
+      <h1>Incidencias informáticas</h1>
+        <p>Con este pequeño formulario ayudanos a encontrar más cual es el problema de tu ordenador/es asignado por el centro educativo.</p>
+   
+      <form>
+        <fieldset>
+          <legend>Información personal</legend>
+          <label for="nombre">Nombre y apellidos:</label>
+          <input type="text" id="full-name" name="name" placeholder="Carlos Mendoza" required size="45"/>  
+       
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="carlosmendoza@gmail.com" size="30"/>
+
+
+
+
+          <label for="age">Edad(opcional):</label>
+          <input type="number" id="age" name="age" min="16" max="100"/>
+
+
+
+
+        </fieldset>
+
+
+
+
+        <fieldset>
+          <legend>Cuentanos sobre la/s averías</legend>
+          <label for="number">Número de dispositivos afectados:</label>
+          <input type="number" id="number" name="number" min="1" max="20"/>
+
+
+
+
+          <label for="texto">Categoría de incidencia:</label>
+          <select>
+            <option selected value="selecciona">Selecciona una opción...</option>
+            <option value="hardware">Hardware</option>
+            <option value="software">Software</option>
+          </select>
+         
+
+
+          <label for="comments">Pequeña descripción de la avería(opcional):</label>
+          <textarea cols="40" rows="15" name="comments" id="comments"></textarea>
+          <button type="submit">Enviar</button>
+
+
+        </fieldset>
+
+
+
+
+        <fieldset>
+            <legend>Cuando necesitas nuestro servicio</legend>
+            <label>Nivel de urgencia para reparar</label>
+            <input type="radio" id="low" name="urgency" value="low"/>
+            <label for="low">Baja</label>
+            <input type="radio" id="medium" name="urgency" value="medium"/>
+            <label for="medium">Media</label>
+            <input type="radio" id="high" name="urgency" value="high"/>
+            <label for="high">Alta</label>
+        </fieldset>
+       
+        <fieldset>
+          <legend>El o los quipos averiados presenta alguna de las siguintes características:</legend>
+         
+          <label for="equipo_nuevo">Equipo nuevo</label>
+          <input
+          checked
+          type="checkbox"
+          id="equipo_nuevo"
+          name="caracteristicas"
+          value="equipo_nuevo"
+          />
+
+
+          <label for="equipo_antiguo">Equipo antiguo</label>
+          <input
+         
+          type="checkbox"
+          id="equipo_antiguo"
+          name="caracteristicas"
+          value="equipo_antiguo"
+          />
+
+
+          <label for="equipo_antiguo con componentes reciclado">Equipo antiguo con componentes reciclados</label>
+          <input
+           
+          type="checkbox"
+          id="equipo_antiguo con componentes reciclado"
+          name="caracteristicas"
+          value="equipo_antiguo con componentes reciclado"
+          />
+
+
+          <label for="equipo_nuevo con componentes reciclado">Equipo nuevo con componentes reciclados</label>
+          <input
+         
+          type="checkbox"
+          id="equipo_nuevo con componentes reciclado"
+          name="caracteristicas"
+          value="equipo_nuevo con componentes reciclado"
+          />
+
+
+
+
+        </fieldset>
+       
+      </form>  
+ 
+  </body>                      
+</html>
