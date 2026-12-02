@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>ASIR Solutions</title>
+  </head>
+  <body>
+    <header>
+      <h1>ASIR Solutions</h1>    
+    </header>
+
+    <nav>
+      <a href="inicio.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="soporte.html">Soporte técnico</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+      <main>
+        <h2></h2>
+
+        <form>
+        <fieldset>
+          <legend>Información personal</legend>
+          <label for="nombre">Nombre y apellidos:</label>
+          <input type="text" id="full-name" name="name" placeholder="Carlos Mendoza" required size="45"/>  
+       
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" placeholder="carlosmendoza@gmail.com" size="30"/>
+
+
+          <label for="age">Edad(opcional):</label>
+          <input type="number" id="age" name="age" min="16" max="100"/>
+
+        </fieldset>
+
+
+        <fieldset>
+          <legend>Cuentanos que necesitas</legend>
+          <label for="texto">Motivo del contacto:</label>
+          <select>
+            <option selected value="seleccionar...">Selecciona una opción...</option>
+            <option value="solicitar">Solicitar presupuesto</option>
+            <option value="consulta ">Consulta sobre servicios</option>
+            <option value="auditoría">Auditoría</option>
+            <option value="revisión">Revisión</option>
+             <option value="otros">Otros</option>
+          </select>
+
+          <label for="comments">Descripción detallada del problema:</label>
+          <textarea cols="60" rows="30" name="comments" id="comments"></textarea>
+          <button type="submit">Enviar</button>
+
+
+        </fieldset>
+       
+        <fieldset>
+          <legend>Servicios de interés:</legend>
+         
+          <label for="sistemas">Sistemas</label>
+          <input
+          checked
+          type="checkbox"
+          id="equipo_nuevo"
+          name="caracteristicas"
+          value="equipo_nuevo"
+          />
+
+
+          <label for="redes">Redes</label>
+          <input
+         
+          type="checkbox"
+          id="equipo_antiguo"
+          name="caracteristicas"
+          value="equipo_antiguo"
+          />
+
+
+          <label for="sSguridad">Seguridad</label>
+          <input
+           
+          type="checkbox"
+          id="equipo_antiguo con componentes reciclado"
+          name="caracteristicas"
+          value="equipo_antiguo con componentes reciclado"
+          />
+
+          
+        </fieldset>
+
+    <footer>
+      <p>&copy; 2026 ASIR Solutions - Todos los derechos reservados.</p>
+      <address>
+        Contacto: <a href="mailto:soporte@asirsolutions.es">soporte@asirsolutions.es</a> | Tel: +34 928 000 123
+      </address>
+    </footer>
+
+
+    
+
+
+    </main>
+  </body>
+</html>
